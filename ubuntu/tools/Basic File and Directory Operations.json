@@ -1,0 +1,467 @@
+[
+  {
+    "name": "basename",
+    "category": "Basic File and Directory Operations",
+    "description": "strip directory and suffix from filenames Print  NAME  with  any leading directory components removed.  If speci-",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "args": {
+          "type": "string",
+          "description": "Arguments and options for basename. Synopsis: basename NAME [SUFFIX] basename OPTION... NAME..."
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "cat",
+    "category": "Basic File and Directory Operations",
+    "description": "concatenate files and print on the standard output Concatenate FILE(s) to standard output. With no FILE, or when FILE is -, read standard input.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "args": {
+          "type": "string",
+          "description": "Arguments and options for cat. Synopsis: cat [OPTION]... [FILE]..."
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "chattr",
+    "category": "Basic File and Directory Operations",
+    "description": "change file attributes on a Linux file system chattr changes the file attributes on a Linux file system.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "args": {
+          "type": "string",
+          "description": "Arguments and options for chattr. Synopsis: chattr [ -RVf ] [ -v version ] [ -p project ] [ mode ] files..."
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "cksum",
+    "category": "Basic File and Directory Operations",
+    "description": "compute and verify file checksums Print or verify checksums.  By default use the 32 bit CRC algorithm.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "args": {
+          "type": "string",
+          "description": "Arguments and options for cksum. Synopsis: cksum [OPTION]... [FILE]..."
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "cmp",
+    "category": "Basic File and Directory Operations",
+    "description": "compare two files byte by byte Compare two files byte by byte. The optional SKIP1 and SKIP2 specify the number of bytes to skip at the",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "args": {
+          "type": "string",
+          "description": "Arguments and options for cmp. Synopsis: cmp [OPTION]... FILE1 [FILE2 [SKIP1 [SKIP2]]]"
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "cp",
+    "category": "Basic File and Directory Operations",
+    "description": "copy files and directories Copy SOURCE to DEST, or multiple SOURCE(s) to DIRECTORY. Mandatory  arguments  to\t long  options are mandatory for short options",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "args": {
+          "type": "string",
+          "description": "Arguments and options for cp. Synopsis: cp [OPTION]... [-T] SOURCE DEST cp [OPTION]... SOURCE... DIRECTORY cp [OPTION]... -t DIRECTORY SOURCE..."
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "df",
+    "category": "Basic File and Directory Operations",
+    "description": "report file system space usage This  manual  page  documents  the  GNU version of df.  df displays the",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "args": {
+          "type": "string",
+          "description": "Arguments and options for df. Synopsis: df [OPTION]... [FILE]..."
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "dirname",
+    "category": "Basic File and Directory Operations",
+    "description": "strip last component from file name Output each NAME with its last non-slash component and trailing slashes",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "args": {
+          "type": "string",
+          "description": "Arguments and options for dirname. Synopsis: dirname [OPTION] NAME..."
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "du",
+    "category": "Basic File and Directory Operations",
+    "description": "estimate file space usage Summarize  device  usage\t of the set of FILEs, recursively for directo- ries.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "args": {
+          "type": "string",
+          "description": "Arguments and options for du. Synopsis: du [OPTION]... [FILE]... du [OPTION]... --files0-from=F"
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "file",
+    "category": "Basic File and Directory Operations",
+    "description": "input/output stream An object type used for streams.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "args": {
+          "type": "string",
+          "description": "Arguments and options for file. Synopsis: #include <stdio.h> typedef /* ... */  FILE;"
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "find",
+    "category": "Basic File and Directory Operations",
+    "description": "search for files in a directory hierarchy This manual page documents the GNU version of find.  GNU find  searches",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "args": {
+          "type": "string",
+          "description": "Arguments and options for find. Synopsis: find  [-H]  [-L] [-P] [-D debugopts] [-Olevel] [starting-point...] [ex- pression]"
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "ln",
+    "category": "Basic File and Directory Operations",
+    "description": "make links between files In  the\t1st form, create a link to TARGET with the name LINK_NAME.  In the 2nd form, create a link to TARGET in the current directory.\tIn the",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "args": {
+          "type": "string",
+          "description": "Arguments and options for ln. Synopsis: ln [OPTION]... [-T] TARGET LINK_NAME ln [OPTION]... TARGET ln [OPTION]... TARGET... DIRECTORY ln [OPTION]... -t DIRECTORY TARGET..."
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "ls",
+    "category": "Basic File and Directory Operations",
+    "description": "list directory contents List  information  about\t the FILEs (the current directory by default). Sort entries alphabetically if none of -cftuvSUX nor --sort  is\tspeci-",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "args": {
+          "type": "string",
+          "description": "Arguments and options for ls. Synopsis: ls [OPTION]... [FILE]..."
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "lsattr",
+    "category": "Basic File and Directory Operations",
+    "description": "list file attributes on a Linux second extended file system lsattr lists the file attributes on a second extended file system.  See",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "args": {
+          "type": "string",
+          "description": "Arguments and options for lsattr. Synopsis: lsattr [ -RVadlpv ] [ files...  ]"
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "mkdir",
+    "category": "Basic File and Directory Operations",
+    "description": "make directories Create the DIRECTORY(ies), if they do not already exist. Mandatory  arguments  to\t long  options are mandatory for short options",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "args": {
+          "type": "string",
+          "description": "Arguments and options for mkdir. Synopsis: mkdir [OPTION]... DIRECTORY..."
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "mktemp",
+    "category": "Basic File and Directory Operations",
+    "description": "create a temporary file or directory Create a temporary file or directory, safely, and print its name.  TEM-",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "args": {
+          "type": "string",
+          "description": "Arguments and options for mktemp. Synopsis: mktemp [OPTION]... [TEMPLATE]"
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "more",
+    "category": "Basic File and Directory Operations",
+    "description": "display the contents of a file in a terminal more is a filter for paging through text one screenful at a time. This",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "args": {
+          "type": "string",
+          "description": "Arguments and options for more. Synopsis: more [options] file ..."
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "mv",
+    "category": "Basic File and Directory Operations",
+    "description": "move (rename) files Rename SOURCE to DEST, or move SOURCE(s) to DIRECTORY. Mandatory  arguments  to\t long  options are mandatory for short options",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "args": {
+          "type": "string",
+          "description": "Arguments and options for mv. Synopsis: mv [OPTION]... [-T] SOURCE DEST mv [OPTION]... SOURCE... DIRECTORY mv [OPTION]... -t DIRECTORY SOURCE..."
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "od",
+    "category": "Basic File and Directory Operations",
+    "description": "dump files in octal and other formats Write an unambiguous representation, octal bytes by default, of FILE to",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "args": {
+          "type": "string",
+          "description": "Arguments and options for od. Synopsis: od [OPTION]... [FILE]... od [-abcdfilosx]... [FILE] [[+]OFFSET[.][b]] od --traditional [OPTION]... [FILE] [[+]OFFSET[.][b] [+][LABEL][.][b]]"
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "pwd",
+    "category": "Basic File and Directory Operations",
+    "description": "print name of current/working directory Print the full filename of the current working directory. -L, --logical",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "args": {
+          "type": "string",
+          "description": "Arguments and options for pwd. Synopsis: pwd [OPTION]..."
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "read",
+    "category": "Basic File and Directory Operations",
+    "description": "read from a file descriptor read()  attempts to read up to count bytes from file descriptor fd into the buffer starting at buf.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "args": {
+          "type": "string",
+          "description": "Arguments and options for read. Synopsis: #include <unistd.h> ssize_t read(int fd, void buf[.count], size_t count);"
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "readlink",
+    "category": "Basic File and Directory Operations",
+    "description": "print resolved symbolic links or canonical file names Note  realpath(1)  is the preferred command to use for canonicalization",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "args": {
+          "type": "string",
+          "description": "Arguments and options for readlink. Synopsis: readlink [OPTION]... FILE..."
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "rename",
+    "category": "Basic File and Directory Operations",
+    "description": "change the name or location of a file rename()\t renames  a  file,  moving it between directories if required.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "args": {
+          "type": "string",
+          "description": "Arguments and options for rename. Synopsis: #include <stdio.h> int rename(const char *oldpath, const char *newpath); #include <fcntl.h>\t    /* Definition of AT_* constants */ #include <stdio.h> int renameat(int olddirfd, const char *oldpath, int newdirfd, const char *newpath); int renameat2(int olddirfd, const char *oldpath, int newdirfd, const char *newpath, unsigned int flags); Feature Test Macro Requirements for glibc (see feature_test_macros(7)): renameat(): Since glibc 2.10: _POSIX_C_SOURCE >= 200809L Before glibc 2.10: _ATFILE_SOURCE renameat2(): _GNU_SOURCE"
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "rm",
+    "category": "Basic File and Directory Operations",
+    "description": "remove files or directories This  manual  page  documents  the  GNU version of rm.  rm removes each specified file.\tBy default, it does not remove directories.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "args": {
+          "type": "string",
+          "description": "Arguments and options for rm. Synopsis: rm [OPTION]... [FILE]..."
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "rmdir",
+    "category": "Basic File and Directory Operations",
+    "description": "remove empty directories Remove the DIRECTORY(ies), if they are empty. --ignore-fail-on-non-empty ignore each failure to remove a non-empty directory",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "args": {
+          "type": "string",
+          "description": "Arguments and options for rmdir. Synopsis: rmdir [OPTION]... DIRECTORY..."
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "shred",
+    "category": "Basic File and Directory Operations",
+    "description": "overwrite a file to hide its contents, and optionally delete it Overwrite  the specified FILE(s) repeatedly, in order to make it harder",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "args": {
+          "type": "string",
+          "description": "Arguments and options for shred. Synopsis: shred [OPTION]... FILE..."
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "stat",
+    "category": "Basic File and Directory Operations",
+    "description": "display file or file system status Display file or file system status. Mandatory  arguments  to\t long  options are mandatory for short options",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "args": {
+          "type": "string",
+          "description": "Arguments and options for stat. Synopsis: stat [OPTION]... FILE..."
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "tee",
+    "category": "Basic File and Directory Operations",
+    "description": "read from standard input and write to standard output and files Copy standard input to each FILE, and also to standard output.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "args": {
+          "type": "string",
+          "description": "Arguments and options for tee. Synopsis: tee [OPTION]... [FILE]..."
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "touch",
+    "category": "Basic File and Directory Operations",
+    "description": "change file timestamps Update  the  access  and modification times of each FILE to the current time.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "args": {
+          "type": "string",
+          "description": "Arguments and options for touch. Synopsis: touch [OPTION]... FILE..."
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "whereis",
+    "category": "Basic File and Directory Operations",
+    "description": "locate the binary, source, and manual page files for a whereis locates the binary, source and manual files for the specified",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "args": {
+          "type": "string",
+          "description": "Arguments and options for whereis. Synopsis: whereis [options] [-BMS directory... -f] name..."
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "which",
+    "category": "Basic File and Directory Operations",
+    "description": "locate a command which returns the pathnames of the files (or links) which would be exe- cuted  in the current environment, had its arguments been given as com-",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "args": {
+          "type": "string",
+          "description": "Arguments and options for which. Synopsis: which [-as] filename ..."
+        }
+      },
+      "required": []
+    }
+  }
+]
